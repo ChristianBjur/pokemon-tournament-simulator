@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pokemon-tournament-simulator"
+version = "0.1.0"
+description = "Pokemon TCG tournament simulator using Limitless metagame data"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "beautifulsoup4>=4.12",
+  "PyYAML>=6.0",
+  "requests>=2.31",
+]
+
+[project.scripts]
+pokemon-simulator = "src.main:main"
+
+[tool.setuptools.packages.find]
+include = ["src*"]

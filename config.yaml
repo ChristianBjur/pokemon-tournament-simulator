@@ -1,0 +1,11 @@
+limitless:
+  format: standard
+  rotation: 2026
+  set: PBL
+
+simulation:
+  players: 256
+  swiss_rounds: 9
+  top_cut: 8
+  simulations: 10000
+  random_seed: 12345
